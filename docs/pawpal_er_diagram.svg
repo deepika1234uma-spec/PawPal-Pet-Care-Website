@@ -1,0 +1,355 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1400" viewBox="0 0 2000 1400">
+  <style>
+    .title { font: 700 28px Georgia, serif; fill: #111; }
+    .sub { font: 14px Georgia, serif; fill: #444; }
+    .entity { fill: #fff; stroke: #111; stroke-width: 2.2; }
+    .attr { fill: #fff; stroke: #111; stroke-width: 1.7; }
+    .rel { fill: #fff; stroke: #111; stroke-width: 2; }
+    .line { fill: none; stroke: #111; stroke-width: 1.7; }
+    .entityText { font: 700 18px Georgia, serif; fill: #111; }
+    .attrText { font: 13px Georgia, serif; fill: #111; }
+    .relText { font: 15px Georgia, serif; fill: #111; }
+    .card { font: 700 17px Georgia, serif; fill: #111; }
+    .note { font: 13px Georgia, serif; fill: #444; }
+    .key { text-decoration: underline; }
+  </style>
+
+  <text x="1000" y="40" text-anchor="middle" class="title">PAWPAL ER DIAGRAM</text>
+  <text x="1000" y="64" text-anchor="middle" class="sub">Chen-style diagram based on the current PawPal project tables and queries</text>
+
+  <rect x="180" y="250" width="150" height="56" class="entity"/>
+  <text x="255" y="285" text-anchor="middle" class="entityText">USER</text>
+  <ellipse cx="90" cy="150" rx="68" ry="22" class="attr"/><text x="90" y="155" text-anchor="middle" class="attrText key">id</text>
+  <line x1="180" y1="260" x2="132" y2="166" class="line"/>
+  <ellipse cx="92" cy="200" rx="92" ry="22" class="attr"/><text x="92" y="205" text-anchor="middle" class="attrText">name / username</text>
+  <line x1="180" y1="270" x2="150" y2="215" class="line"/>
+  <ellipse cx="95" cy="250" rx="62" ry="22" class="attr"/><text x="95" y="255" text-anchor="middle" class="attrText">email</text>
+  <line x1="180" y1="280" x2="157" y2="252" class="line"/>
+  <ellipse cx="92" cy="340" rx="72" ry="22" class="attr"/><text x="92" y="345" text-anchor="middle" class="attrText">mobile_no</text>
+  <line x1="180" y1="292" x2="150" y2="330" class="line"/>
+  <ellipse cx="120" cy="390" rx="72" ry="22" class="attr"/><text x="120" y="395" text-anchor="middle" class="attrText">password</text>
+  <line x1="180" y1="300" x2="155" y2="376" class="line"/>
+  <ellipse cx="245" cy="120" rx="70" ry="22" class="attr"/><text x="245" y="125" text-anchor="middle" class="attrText">is_admin</text>
+  <line x1="245" y1="250" x2="245" y2="142" class="line"/>
+  <ellipse cx="370" cy="145" rx="82" ry="22" class="attr"/><text x="370" y="150" text-anchor="middle" class="attrText">is_provider</text>
+  <line x1="290" y1="250" x2="344" y2="164" class="line"/>
+  <ellipse cx="410" cy="205" rx="52" ry="22" class="attr"/><text x="410" y="210" text-anchor="middle" class="attrText">otp</text>
+  <line x1="315" y1="255" x2="387" y2="222" class="line"/>
+  <ellipse cx="425" cy="255" rx="84" ry="22" class="attr"/><text x="425" y="260" text-anchor="middle" class="attrText">otp_expiry</text>
+  <line x1="330" y1="278" x2="341" y2="274" class="line"/>
+  <ellipse cx="420" cy="315" rx="76" ry="22" class="attr"/><text x="420" y="320" text-anchor="middle" class="attrText">is_frozen</text>
+  <line x1="330" y1="292" x2="349" y2="302" class="line"/>
+  <ellipse cx="442" cy="375" rx="120" ry="22" class="attr"/><text x="442" y="380" text-anchor="middle" class="attrText">failed_login_attempts</text>
+  <line x1="330" y1="300" x2="323" y2="373" class="line"/>
+  <ellipse cx="410" cy="435" rx="76" ry="22" class="attr"/><text x="410" y="440" text-anchor="middle" class="attrText">lock_until</text>
+  <line x1="312" y1="306" x2="390" y2="420" class="line"/>
+  <ellipse cx="340" cy="495" rx="88" ry="22" class="attr"/><text x="340" y="500" text-anchor="middle" class="attrText">profile_image</text>
+  <line x1="290" y1="306" x2="327" y2="474" class="line"/>
+
+  <rect x="200" y="560" width="120" height="56" class="entity"/>
+  <text x="260" y="595" text-anchor="middle" class="entityText">PET</text>
+  <ellipse cx="110" cy="525" rx="55" ry="22" class="attr"/><text x="110" y="530" text-anchor="middle" class="attrText key">id</text>
+  <line x1="200" y1="575" x2="150" y2="539" class="line"/>
+  <ellipse cx="105" cy="575" rx="65" ry="22" class="attr"/><text x="105" y="580" text-anchor="middle" class="attrText">user_id</text>
+  <line x1="200" y1="590" x2="170" y2="582" class="line"/>
+  <ellipse cx="110" cy="625" rx="55" ry="22" class="attr"/><text x="110" y="630" text-anchor="middle" class="attrText">name</text>
+  <line x1="200" y1="602" x2="165" y2="617" class="line"/>
+  <ellipse cx="255" cy="710" rx="50" ry="22" class="attr"/><text x="255" y="715" text-anchor="middle" class="attrText">type</text>
+  <line x1="260" y1="616" x2="255" y2="688" class="line"/>
+  <ellipse cx="390" cy="620" rx="60" ry="22" class="attr"/><text x="390" y="625" text-anchor="middle" class="attrText">breed</text>
+  <line x1="320" y1="600" x2="340" y2="609" class="line"/>
+  <ellipse cx="400" cy="570" rx="48" ry="22" class="attr"/><text x="400" y="575" text-anchor="middle" class="attrText">age</text>
+  <line x1="320" y1="585" x2="356" y2="578" class="line"/>
+  <ellipse cx="392" cy="520" rx="54" ry="22" class="attr"/><text x="392" y="525" text-anchor="middle" class="attrText">image</text>
+  <line x1="320" y1="572" x2="356" y2="533" class="line"/>
+
+  <rect x="560" y="520" width="180" height="56" class="entity"/>
+  <text x="650" y="555" text-anchor="middle" class="entityText">APPOINTMENT</text>
+  <ellipse cx="520" cy="430" rx="55" ry="22" class="attr"/><text x="520" y="435" text-anchor="middle" class="attrText key">id</text>
+  <line x1="590" y1="520" x2="540" y2="447" class="line"/>
+  <ellipse cx="590" cy="390" rx="65" ry="22" class="attr"/><text x="590" y="395" text-anchor="middle" class="attrText">user_id</text>
+  <line x1="620" y1="520" x2="598" y2="412" class="line"/>
+  <ellipse cx="660" cy="380" rx="58" ry="22" class="attr"/><text x="660" y="385" text-anchor="middle" class="attrText">pet_id</text>
+  <line x1="652" y1="520" x2="660" y2="402" class="line"/>
+  <ellipse cx="750" cy="405" rx="58" ry="22" class="attr"/><text x="750" y="410" text-anchor="middle" class="attrText">service</text>
+  <line x1="685" y1="520" x2="730" y2="423" class="line"/>
+  <ellipse cx="815" cy="470" rx="100" ry="22" class="attr"/><text x="815" y="475" text-anchor="middle" class="attrText">appointment_date</text>
+  <line x1="735" y1="530" x2="778" y2="486" class="line"/>
+  <ellipse cx="825" cy="525" rx="102" ry="22" class="attr"/><text x="825" y="530" text-anchor="middle" class="attrText">appointment_time</text>
+  <line x1="740" y1="548" x2="723" y2="546" class="line"/>
+  <ellipse cx="810" cy="585" rx="56" ry="22" class="attr"/><text x="810" y="590" text-anchor="middle" class="attrText">status</text>
+  <line x1="740" y1="560" x2="783" y2="575" class="line"/>
+  <ellipse cx="740" cy="650" rx="52" ry="22" class="attr"/><text x="740" y="655" text-anchor="middle" class="attrText">notes</text>
+  <line x1="705" y1="576" x2="729" y2="629" class="line"/>
+
+  <rect x="560" y="785" width="160" height="56" class="entity"/>
+  <text x="640" y="820" text-anchor="middle" class="entityText">BOOKINGS</text>
+  <ellipse cx="515" cy="735" rx="55" ry="22" class="attr"/><text x="515" y="740" text-anchor="middle" class="attrText key">id</text>
+  <line x1="590" y1="785" x2="535" y2="752" class="line"/>
+  <ellipse cx="590" cy="705" rx="65" ry="22" class="attr"/><text x="590" y="710" text-anchor="middle" class="attrText">user_id</text>
+  <line x1="620" y1="785" x2="598" y2="727" class="line"/>
+  <ellipse cx="700" cy="700" rx="90" ry="22" class="attr"/><text x="700" y="705" text-anchor="middle" class="attrText">customer_name</text>
+  <line x1="655" y1="785" x2="690" y2="720" class="line"/>
+  <ellipse cx="785" cy="760" rx="78" ry="22" class="attr"/><text x="785" y="765" text-anchor="middle" class="attrText">service_type</text>
+  <line x1="720" y1="800" x2="752" y2="775" class="line"/>
+  <ellipse cx="785" cy="840" rx="85" ry="22" class="attr"/><text x="785" y="845" text-anchor="middle" class="attrText">booking_date</text>
+  <line x1="720" y1="826" x2="748" y2="833" class="line"/>
+  <ellipse cx="705" cy="900" rx="56" ry="22" class="attr"/><text x="705" y="905" text-anchor="middle" class="attrText">status</text>
+  <line x1="670" y1="841" x2="695" y2="880" class="line"/>
+
+  <rect x="900" y="785" width="260" height="56" class="entity"/>
+  <text x="1030" y="820" text-anchor="middle" class="entityText">PET_SERVICES_BOOKINGS</text>
+  <ellipse cx="900" cy="700" rx="55" ry="22" class="attr"/><text x="900" y="705" text-anchor="middle" class="attrText key">id</text>
+  <line x1="955" y1="785" x2="918" y2="719" class="line"/>
+  <ellipse cx="1010" cy="675" rx="90" ry="22" class="attr"/><text x="1010" y="680" text-anchor="middle" class="attrText">customer_name</text>
+  <line x1="1015" y1="785" x2="1011" y2="697" class="line"/>
+  <ellipse cx="1135" cy="710" rx="78" ry="22" class="attr"/><text x="1135" y="715" text-anchor="middle" class="attrText">service_type</text>
+  <line x1="1085" y1="785" x2="1116" y2="728" class="line"/>
+  <ellipse cx="1210" cy="790" rx="85" ry="22" class="attr"/><text x="1210" y="795" text-anchor="middle" class="attrText">booking_date</text>
+  <line x1="1160" y1="810" x2="1125" y2="810" class="line"/>
+  <ellipse cx="1200" cy="865" rx="85" ry="22" class="attr"/><text x="1200" y="870" text-anchor="middle" class="attrText">booking_time</text>
+  <line x1="1160" y1="830" x2="1175" y2="850" class="line"/>
+  <ellipse cx="1110" cy="930" rx="56" ry="22" class="attr"/><text x="1110" y="935" text-anchor="middle" class="attrText">status</text>
+  <line x1="1080" y1="841" x2="1098" y2="908" class="line"/>
+
+  <rect x="1325" y="250" width="185" height="56" class="entity"/>
+  <text x="1417" y="285" text-anchor="middle" class="entityText">SHOP_PRODUCT</text>
+  <ellipse cx="1300" cy="145" rx="55" ry="22" class="attr"/><text x="1300" y="150" text-anchor="middle" class="attrText key">id</text>
+  <line x1="1365" y1="250" x2="1317" y2="163" class="line"/>
+  <ellipse cx="1385" cy="110" rx="55" ry="22" class="attr"/><text x="1385" y="115" text-anchor="middle" class="attrText">name</text>
+  <line x1="1400" y1="250" x2="1389" y2="132" class="line"/>
+  <ellipse cx="1485" cy="125" rx="70" ry="22" class="attr"/><text x="1485" y="130" text-anchor="middle" class="attrText">category</text>
+  <line x1="1435" y1="250" x2="1470" y2="145" class="line"/>
+  <ellipse cx="1570" cy="195" rx="80" ry="22" class="attr"/><text x="1570" y="200" text-anchor="middle" class="attrText">description</text>
+  <line x1="1470" y1="255" x2="1540" y2="212" class="line"/>
+  <ellipse cx="1590" cy="260" rx="50" ry="22" class="attr"/><text x="1590" y="265" text-anchor="middle" class="attrText">price</text>
+  <line x1="1510" y1="278" x2="1541" y2="268" class="line"/>
+  <ellipse cx="1590" cy="320" rx="50" ry="22" class="attr"/><text x="1590" y="325" text-anchor="middle" class="attrText">stock</text>
+  <line x1="1510" y1="292" x2="1541" y2="311" class="line"/>
+  <ellipse cx="1565" cy="385" rx="72" ry="22" class="attr"/><text x="1565" y="390" text-anchor="middle" class="attrText">image_url</text>
+  <line x1="1490" y1="306" x2="1538" y2="368" class="line"/>
+  <ellipse cx="1485" cy="435" rx="65" ry="22" class="attr"/><text x="1485" y="440" text-anchor="middle" class="attrText">is_active</text>
+  <line x1="1455" y1="306" x2="1474" y2="414" class="line"/>
+
+  <rect x="1325" y="520" width="150" height="56" class="entity"/>
+  <text x="1400" y="555" text-anchor="middle" class="entityText">WISHLIST</text>
+  <ellipse cx="1260" cy="455" rx="55" ry="22" class="attr"/><text x="1260" y="460" text-anchor="middle" class="attrText key">id</text>
+  <line x1="1360" y1="520" x2="1280" y2="472" class="line"/>
+  <ellipse cx="1310" cy="405" rx="65" ry="22" class="attr"/><text x="1310" y="410" text-anchor="middle" class="attrText">user_id</text>
+  <line x1="1375" y1="520" x2="1325" y2="425" class="line"/>
+  <ellipse cx="1410" cy="400" rx="72" ry="22" class="attr"/><text x="1410" y="405" text-anchor="middle" class="attrText">product_id</text>
+  <line x1="1400" y1="520" x2="1407" y2="422" class="line"/>
+  <ellipse cx="1510" cy="445" rx="62" ry="22" class="attr"/><text x="1510" y="450" text-anchor="middle" class="attrText">quantity</text>
+  <line x1="1430" y1="520" x2="1488" y2="461" class="line"/>
+  <ellipse cx="1540" cy="515" rx="72" ry="22" class="attr"/><text x="1540" y="520" text-anchor="middle" class="attrText">created_at</text>
+  <line x1="1475" y1="545" x2="1468" y2="544" class="line"/>
+
+  <rect x="1325" y="785" width="195" height="56" class="entity"/>
+  <text x="1422" y="820" text-anchor="middle" class="entityText">PRODUCT_REVIEW</text>
+  <ellipse cx="1280" cy="695" rx="55" ry="22" class="attr"/><text x="1280" y="700" text-anchor="middle" class="attrText key">id</text>
+  <line x1="1360" y1="785" x2="1298" y2="713" class="line"/>
+  <ellipse cx="1360" cy="655" rx="72" ry="22" class="attr"/><text x="1360" y="660" text-anchor="middle" class="attrText">product_id</text>
+  <line x1="1390" y1="785" x2="1366" y2="676" class="line"/>
+  <ellipse cx="1440" cy="645" rx="65" ry="22" class="attr"/><text x="1440" y="650" text-anchor="middle" class="attrText">user_id</text>
+  <line x1="1420" y1="785" x2="1433" y2="666" class="line"/>
+  <ellipse cx="1535" cy="675" rx="84" ry="22" class="attr"/><text x="1535" y="680" text-anchor="middle" class="attrText">user_name</text>
+  <line x1="1460" y1="785" x2="1514" y2="692" class="line"/>
+  <ellipse cx="1600" cy="740" rx="52" ry="22" class="attr"/><text x="1600" y="745" text-anchor="middle" class="attrText">rating</text>
+  <line x1="1520" y1="800" x2="1578" y2="756" class="line"/>
+  <ellipse cx="1600" cy="810" rx="62" ry="22" class="attr"/><text x="1600" y="815" text-anchor="middle" class="attrText">comment</text>
+  <line x1="1520" y1="815" x2="1538" y2="814" class="line"/>
+  <ellipse cx="1560" cy="880" rx="72" ry="22" class="attr"/><text x="1560" y="885" text-anchor="middle" class="attrText">photo_url</text>
+  <line x1="1500" y1="841" x2="1538" y2="865" class="line"/>
+  <ellipse cx="1470" cy="940" rx="72" ry="22" class="attr"/><text x="1470" y="945" text-anchor="middle" class="attrText">created_at</text>
+  <line x1="1460" y1="841" x2="1468" y2="918" class="line"/>
+
+  <rect x="1660" y="520" width="175" height="56" class="entity"/>
+  <text x="1748" y="555" text-anchor="middle" class="entityText">SHOP_ORDER</text>
+  <ellipse cx="1660" cy="405" rx="55" ry="22" class="attr"/><text x="1660" y="410" text-anchor="middle" class="attrText key">id</text>
+  <line x1="1700" y1="520" x2="1672" y2="425" class="line"/>
+  <ellipse cx="1725" cy="375" rx="65" ry="22" class="attr"/><text x="1725" y="380" text-anchor="middle" class="attrText">user_id</text>
+  <line x1="1735" y1="520" x2="1727" y2="397" class="line"/>
+  <ellipse cx="1805" cy="385" rx="72" ry="22" class="attr"/><text x="1805" y="390" text-anchor="middle" class="attrText">product_id</text>
+  <line x1="1770" y1="520" x2="1792" y2="406" class="line"/>
+  <ellipse cx="1885" cy="435" rx="62" ry="22" class="attr"/><text x="1885" y="440" text-anchor="middle" class="attrText">quantity</text>
+  <line x1="1800" y1="520" x2="1862" y2="452" class="line"/>
+  <ellipse cx="1915" cy="500" rx="82" ry="22" class="attr"/><text x="1915" y="505" text-anchor="middle" class="attrText">total_amount</text>
+  <line x1="1835" y1="548" x2="1840" y2="548" class="line"/>
+  <ellipse cx="1918" cy="565" rx="95" ry="22" class="attr"/><text x="1918" y="570" text-anchor="middle" class="attrText">payment_method</text>
+  <line x1="1835" y1="560" x2="1823" y2="560" class="line"/>
+  <ellipse cx="1915" cy="630" rx="92" ry="22" class="attr"/><text x="1915" y="635" text-anchor="middle" class="attrText">payment_status</text>
+  <line x1="1835" y1="574" x2="1878" y2="616" class="line"/>
+  <ellipse cx="1885" cy="695" rx="56" ry="22" class="attr"/><text x="1885" y="700" text-anchor="middle" class="attrText">status</text>
+  <line x1="1802" y1="576" x2="1865" y2="681" class="line"/>
+  <ellipse cx="1805" cy="760" rx="80" ry="22" class="attr"/><text x="1805" y="765" text-anchor="middle" class="attrText">tracking_note</text>
+  <line x1="1770" y1="576" x2="1790" y2="738" class="line"/>
+  <ellipse cx="1710" cy="790" rx="98" ry="22" class="attr"/><text x="1710" y="795" text-anchor="middle" class="attrText">shipping_address</text>
+  <line x1="1735" y1="576" x2="1720" y2="768" class="line"/>
+  <ellipse cx="1625" cy="730" rx="88" ry="22" class="attr"/><text x="1625" y="735" text-anchor="middle" class="attrText">customer_mobile</text>
+  <line x1="1698" y1="576" x2="1645" y2="714" class="line"/>
+  <ellipse cx="1595" cy="660" rx="76" ry="22" class="attr"/><text x="1595" y="665" text-anchor="middle" class="attrText">delivery_slot</text>
+  <line x1="1680" y1="560" x2="1620" y2="646" class="line"/>
+  <ellipse cx="1605" cy="590" rx="74" ry="22" class="attr"/><text x="1605" y="595" text-anchor="middle" class="attrText">coupon_code</text>
+  <line x1="1660" y1="548" x2="1650" y2="555" class="line"/>
+  <ellipse cx="1600" cy="520" rx="74" ry="22" class="attr"/><text x="1600" y="525" text-anchor="middle" class="attrText">payment_ref</text>
+  <line x1="1660" y1="535" x2="1670" y2="532" class="line"/>
+  <ellipse cx="1605" cy="450" rx="72" ry="22" class="attr"/><text x="1605" y="455" text-anchor="middle" class="attrText">created_at</text>
+  <line x1="1680" y1="520" x2="1625" y2="468" class="line"/>
+
+  <rect x="885" y="1085" width="175" height="56" class="entity"/>
+  <text x="972" y="1120" text-anchor="middle" class="entityText">USER_ADDRESS</text>
+  <ellipse cx="835" cy="1040" rx="55" ry="22" class="attr"/><text x="835" y="1045" text-anchor="middle" class="attrText key">id</text>
+  <line x1="885" y1="1102" x2="854" y2="1058" class="line"/>
+  <ellipse cx="890" cy="1000" rx="65" ry="22" class="attr"/><text x="890" y="1005" text-anchor="middle" class="attrText">user_id</text>
+  <line x1="930" y1="1085" x2="900" y2="1022" class="line"/>
+  <ellipse cx="970" cy="980" rx="52" ry="22" class="attr"/><text x="970" y="985" text-anchor="middle" class="attrText">label</text>
+  <line x1="972" y1="1085" x2="970" y2="1002" class="line"/>
+  <ellipse cx="1065" cy="1000" rx="68" ry="22" class="attr"/><text x="1065" y="1005" text-anchor="middle" class="attrText">address</text>
+  <line x1="1015" y1="1085" x2="1045" y2="1020" class="line"/>
+  <ellipse cx="1145" cy="1060" rx="68" ry="22" class="attr"/><text x="1145" y="1065" text-anchor="middle" class="attrText">is_default</text>
+  <line x1="1060" y1="1105" x2="1110" y2="1073" class="line"/>
+  <ellipse cx="1125" cy="1135" rx="72" ry="22" class="attr"/><text x="1125" y="1140" text-anchor="middle" class="attrText">created_at</text>
+  <line x1="1060" y1="1125" x2="1053" y2="1125" class="line"/>
+
+  <rect x="1240" y="1085" width="175" height="56" class="entity"/>
+  <text x="1327" y="1120" text-anchor="middle" class="entityText">DELIVERY_SLOT</text>
+  <ellipse cx="1210" cy="1005" rx="55" ry="22" class="attr"/><text x="1210" y="1010" text-anchor="middle" class="attrText key">id</text>
+  <line x1="1275" y1="1085" x2="1228" y2="1023" class="line"/>
+  <ellipse cx="1295" cy="975" rx="72" ry="22" class="attr"/><text x="1295" y="980" text-anchor="middle" class="attrText">slot_label</text>
+  <line x1="1310" y1="1085" x2="1299" y2="997" class="line"/>
+  <ellipse cx="1390" cy="990" rx="68" ry="22" class="attr"/><text x="1390" y="995" text-anchor="middle" class="attrText">slot_date</text>
+  <line x1="1350" y1="1085" x2="1378" y2="1011" class="line"/>
+  <ellipse cx="1470" cy="1055" rx="72" ry="22" class="attr"/><text x="1470" y="1060" text-anchor="middle" class="attrText">start_time</text>
+  <line x1="1415" y1="1105" x2="1445" y2="1070" class="line"/>
+  <ellipse cx="1470" cy="1130" rx="66" ry="22" class="attr"/><text x="1470" y="1135" text-anchor="middle" class="attrText">end_time</text>
+  <line x1="1415" y1="1122" x2="1404" y2="1122" class="line"/>
+  <ellipse cx="1390" cy="1195" rx="65" ry="22" class="attr"/><text x="1390" y="1200" text-anchor="middle" class="attrText">is_active</text>
+  <line x1="1365" y1="1141" x2="1380" y2="1174" class="line"/>
+
+  <rect x="1605" y="1085" width="170" height="56" class="entity"/>
+  <text x="1690" y="1120" text-anchor="middle" class="entityText">SHOP_COUPON</text>
+  <ellipse cx="1585" cy="995" rx="55" ry="22" class="attr"/><text x="1585" y="1000" text-anchor="middle" class="attrText key">id</text>
+  <line x1="1640" y1="1085" x2="1602" y2="1013" class="line"/>
+  <ellipse cx="1650" cy="960" rx="50" ry="22" class="attr"/><text x="1650" y="965" text-anchor="middle" class="attrText">code</text>
+  <line x1="1670" y1="1085" x2="1656" y2="982" class="line"/>
+  <ellipse cx="1730" cy="958" rx="48" ry="22" class="attr"/><text x="1730" y="963" text-anchor="middle" class="attrText">type</text>
+  <line x1="1702" y1="1085" x2="1724" y2="980" class="line"/>
+  <ellipse cx="1800" cy="995" rx="52" ry="22" class="attr"/><text x="1800" y="1000" text-anchor="middle" class="attrText">value</text>
+  <line x1="1740" y1="1085" x2="1780" y2="1013" class="line"/>
+  <ellipse cx="1835" cy="1065" rx="86" ry="22" class="attr"/><text x="1835" y="1070" text-anchor="middle" class="attrText">min_subtotal</text>
+  <line x1="1775" y1="1100" x2="1790" y2="1092" class="line"/>
+  <ellipse cx="1830" cy="1135" rx="68" ry="22" class="attr"/><text x="1830" y="1140" text-anchor="middle" class="attrText">max_uses</text>
+  <line x1="1775" y1="1120" x2="1762" y2="1120" class="line"/>
+  <ellipse cx="1805" cy="1200" rx="72" ry="22" class="attr"/><text x="1805" y="1205" text-anchor="middle" class="attrText">used_count</text>
+  <line x1="1740" y1="1141" x2="1783" y2="1184" class="line"/>
+  <ellipse cx="1715" cy="1240" rx="72" ry="22" class="attr"/><text x="1715" y="1245" text-anchor="middle" class="attrText">expires_at</text>
+  <line x1="1708" y1="1141" x2="1712" y2="1218" class="line"/>
+
+  <rect x="540" y="1085" width="240" height="56" class="entity"/>
+  <text x="660" y="1120" text-anchor="middle" class="entityText">PROVIDER_UNAVAILABLE</text>
+  <ellipse cx="530" cy="1000" rx="55" ry="22" class="attr"/><text x="530" y="1005" text-anchor="middle" class="attrText key">id</text>
+  <line x1="595" y1="1085" x2="547" y2="1018" class="line"/>
+  <ellipse cx="635" cy="970" rx="95" ry="22" class="attr"/><text x="635" y="975" text-anchor="middle" class="attrText">provider_email</text>
+  <line x1="640" y1="1085" x2="636" y2="992" class="line"/>
+  <ellipse cx="750" cy="990" rx="78" ry="22" class="attr"/><text x="750" y="995" text-anchor="middle" class="attrText">service_type</text>
+  <line x1="700" y1="1085" x2="735" y2="1011" class="line"/>
+  <ellipse cx="820" cy="1060" rx="62" ry="22" class="attr"/><text x="820" y="1065" text-anchor="middle" class="attrText">day_date</text>
+  <line x1="780" y1="1105" x2="792" y2="1078" class="line"/>
+  <ellipse cx="805" cy="1135" rx="52" ry="22" class="attr"/><text x="805" y="1140" text-anchor="middle" class="attrText">reason</text>
+  <line x1="780" y1="1122" x2="753" y2="1129" class="line"/>
+  <ellipse cx="735" cy="1200" rx="72" ry="22" class="attr"/><text x="735" y="1205" text-anchor="middle" class="attrText">created_at</text>
+  <line x1="720" y1="1141" x2="728" y2="1178" class="line"/>
+
+  <polygon points="260,430 320,490 260,550 200,490" class="rel"/>
+  <text x="260" y="495" text-anchor="middle" class="relText">Owns</text>
+  <line x1="255" y1="306" x2="255" y2="430" class="line"/>
+  <line x1="260" y1="550" x2="260" y2="560" class="line"/>
+  <text x="236" y="355" class="card">1</text>
+  <text x="236" y="548" class="card">N</text>
+
+  <polygon points="445,540 510,585 445,630 380,585" class="rel"/>
+  <text x="445" y="590" text-anchor="middle" class="relText">Schedules</text>
+  <line x1="320" y1="590" x2="380" y2="585" class="line"/>
+  <line x1="510" y1="585" x2="560" y2="550" class="line"/>
+  <text x="345" y="570" class="card">1</text>
+  <text x="535" y="560" class="card">N</text>
+
+  <polygon points="445,360 510,420 445,480 380,420" class="rel"/>
+  <text x="445" y="425" text-anchor="middle" class="relText">Books</text>
+  <line x1="330" y1="278" x2="380" y2="410" class="line"/>
+  <line x1="510" y1="420" x2="585" y2="520" class="line"/>
+  <text x="360" y="320" class="card">1</text>
+  <text x="555" y="498" class="card">N</text>
+
+  <polygon points="445,760 510,805 445,850 380,805" class="rel"/>
+  <text x="445" y="810" text-anchor="middle" class="relText">Requests</text>
+  <line x1="285" y1="306" x2="410" y2="765" class="line"/>
+  <line x1="510" y1="805" x2="560" y2="813" class="line"/>
+  <text x="335" y="550" class="card">1</text>
+  <text x="530" y="790" class="card">N</text>
+
+  <polygon points="825,805 865,845 825,885 785,845" class="rel"/>
+  <text x="825" y="850" text-anchor="middle" class="relText">Checks</text>
+  <line x1="720" y1="820" x2="785" y2="845" class="line"/>
+  <line x1="865" y1="845" x2="900" y2="813" class="line"/>
+  <text x="748" y="805" class="card">1</text>
+  <text x="875" y="824" class="card">N</text>
+
+  <polygon points="1090,520 1160,575 1090,630 1020,575" class="rel"/>
+  <text x="1090" y="580" text-anchor="middle" class="relText">Places</text>
+  <line x1="330" y1="288" x2="1020" y2="570" class="line"/>
+  <line x1="1160" y1="575" x2="1660" y2="548" class="line"/>
+  <text x="650" y="390" class="card">1</text>
+  <text x="1628" y="535" class="card">N</text>
+
+  <polygon points="1235,515 1290,550 1235,585 1180,550" class="rel"/>
+  <text x="1235" y="555" text-anchor="middle" class="relText">Adds</text>
+  <line x1="320" y1="280" x2="1180" y2="545" class="line"/>
+  <line x1="1290" y1="550" x2="1325" y2="550" class="line"/>
+  <text x="700" y="430" class="card">1</text>
+  <text x="1298" y="536" class="card">N</text>
+
+  <polygon points="1235,790 1290,815 1235,840 1180,815" class="rel"/>
+  <text x="1235" y="820" text-anchor="middle" class="relText">Writes</text>
+  <line x1="315" y1="300" x2="1180" y2="810" class="line"/>
+  <line x1="1290" y1="815" x2="1325" y2="815" class="line"/>
+  <text x="760" y="605" class="card">1</text>
+  <text x="1298" y="802" class="card">N</text>
+
+  <polygon points="1400,445 1455,480 1400,515 1345,480" class="rel"/>
+  <text x="1400" y="485" text-anchor="middle" class="relText">Listed In</text>
+  <line x1="1400" y1="306" x2="1400" y2="445" class="line"/>
+  <line x1="1400" y1="515" x2="1400" y2="520" class="line"/>
+  <text x="1410" y="385" class="card">1</text>
+  <text x="1410" y="510" class="card">N</text>
+
+  <polygon points="1420,640 1475,675 1420,710 1365,675" class="rel"/>
+  <text x="1420" y="680" text-anchor="middle" class="relText">Reviewed</text>
+  <line x1="1420" y1="306" x2="1420" y2="640" class="line"/>
+  <line x1="1420" y1="710" x2="1420" y2="785" class="line"/>
+  <text x="1430" y="500" class="card">1</text>
+  <text x="1430" y="760" class="card">N</text>
+
+  <polygon points="1565,445 1615,480 1565,515 1515,480" class="rel"/>
+  <text x="1565" y="485" text-anchor="middle" class="relText">Ordered</text>
+  <line x1="1500" y1="280" x2="1530" y2="455" class="line"/>
+  <line x1="1615" y1="480" x2="1660" y2="540" class="line"/>
+  <text x="1510" y="400" class="card">1</text>
+  <text x="1630" y="520" class="card">N</text>
+
+  <polygon points="795,1125 850,1170 795,1215 740,1170" class="rel"/>
+  <text x="795" y="1175" text-anchor="middle" class="relText">Stores</text>
+  <line x1="300" y1="306" x2="740" y2="1160" class="line"/>
+  <line x1="850" y1="1170" x2="885" y2="1113" class="line"/>
+  <text x="470" y="735" class="card">1</text>
+  <text x="865" y="1120" class="card">N</text>
+
+  <path d="M 1415 1115 C 1490 1040, 1560 995, 1605 1115" class="line" stroke-dasharray="8 6"/>
+  <text x="1510" y="1038" text-anchor="middle" class="note">soft link via coupon_code</text>
+  <path d="M 1415 1110 C 1500 980, 1580 840, 1660 670" class="line" stroke-dasharray="8 6"/>
+  <text x="1525" y="900" text-anchor="middle" class="note">slot value used in orders</text>
+  <path d="M 780 1110 C 835 1000, 900 920, 980 840" class="line" stroke-dasharray="8 6"/>
+  <text x="860" y="945" text-anchor="middle" class="note">busy dates affect booking flows</text>
+
+  <text x="1000" y="1360" text-anchor="middle" class="sub">Underlined attributes are primary keys. Dashed lines show inferred application-level links.</text>
+</svg>

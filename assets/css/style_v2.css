@@ -1,0 +1,1077 @@
+/* =======================
+   GLOBAL RESET & BASE
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fb;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body>.main-container {
+    flex: 1 0 auto;
+}
+
+/* =======================
+   NAVBAR / HEADER
+======================= */
+.navbar {
+    background: linear-gradient(135deg, #ff8a00, #ff5f6d);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.navbar .logo .logo-mark {
+    font-size: 26px;
+    line-height: 1;
+}
+
+.user-area {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-name {
+    color: #fff;
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: .3px;
+    text-transform: capitalize;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, .22);
+    max-width: 220px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.user-pill {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: relative;
+    overflow: visible;
+}
+
+.user-pill::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, #60a5fa, #22d3ee, #34d399, #f59e0b, #60a5fa);
+    animation: ringSpin 2.6s linear infinite;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, .35), 0 0 12px rgba(59, 130, 246, .65);
+}
+
+.user-pill::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff8a00, #ff5f6d);
+    z-index: 1;
+}
+
+.user-avatar {
+    width: 44px !important;
+    height: 44px !important;
+    border-radius: 50% !important;
+    clip-path: circle(50% at 50% 50%);
+    object-fit: cover !important;
+    display: block;
+    position: relative;
+    z-index: 2;
+    border: 2px solid rgba(255, 255, 255, .92);
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+}
+
+.navbar .user-pill img.user-avatar {
+    width: 44px !important;
+    height: 44px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+}
+
+@keyframes ringSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =======================
+   LOGIN & REGISTER
+======================= */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+    min-height: 100vh;
+}
+
+.login-box {
+    background: #fff;
+    padding: 25px;
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 15px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #ff7f50;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #ff5722;
+}
+
+.login-box form {
+    display: grid;
+    gap: 8px;
+}
+
+.login-links {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #e2e8f0;
+    display: grid;
+    gap: 10px;
+}
+
+.login-links p {
+    margin: 0;
+    color: #475569;
+    font-size: 14px;
+}
+
+.login-links a {
+    color: #0f766e;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.login-links a:hover {
+    text-decoration: underline;
+}
+
+/* =======================
+   DASHBOARD
+======================= */
+.dashboard-container {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.dashboard-home {
+    min-height: calc(100vh - 80px);
+    background:
+        radial-gradient(900px 380px at 18% 12%, rgba(255, 138, 0, .22), rgba(255, 138, 0, 0) 60%),
+        radial-gradient(900px 380px at 86% 18%, rgba(255, 95, 109, .22), rgba(255, 95, 109, 0) 62%),
+        linear-gradient(135deg, #fff7ed 0%, #fff1f2 45%, #f8fafc 100%);
+    border-radius: 18px;
+}
+
+.dashboard-home h2 {
+    color: #0f172a;
+}
+
+.dashboard-home p {
+    color: #334155;
+}
+
+.dashboard-contact {
+    display: inline-block;
+    margin: 28px 0 24px;
+    padding: 10px 14px;
+    background: #fff;
+    border: 1px solid #fed7aa;
+    border-radius: 10px;
+    color: #334155;
+    font-weight: 700;
+}
+
+.dashboard-contact a {
+    color: #ea580c;
+    text-decoration: none;
+}
+
+.dashboard-contact a:hover {
+    text-decoration: underline;
+}
+
+.dashboard-container h2 {
+    margin-bottom: 5px;
+}
+
+.dashboard-container p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* BUTTON GRID */
+.dashboard-menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* REAL BUTTON STYLE */
+.dashboard-menu button {
+    background: linear-gradient(135deg, #ff8a00, #ff5f6d);
+    color: white;
+
+    padding: 16px 32px;
+    border-radius: 16px;
+
+    border: none;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    min-width: 220px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-menu button:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Dashboard slideshow (user/dashboard.php) */
+.dashboard-home .dog-slider-wrap {
+    max-width: 1100px;
+    margin: 26px auto 0;
+    text-align: left
+}
+
+.dashboard-home .dog-slider {
+    overflow: hidden;
+    border-radius: 14px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .1)
+}
+
+.dashboard-home .dog-track {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    width: max-content;
+    animation: dogSlide 28s linear infinite
+}
+
+.dashboard-home .dog-card {
+    min-width: 240px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 10px;
+    overflow: hidden
+}
+
+.dashboard-home .dog-card img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    display: block
+}
+
+.dashboard-home .dog-card p {
+    margin: 0;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #9a3412
+}
+
+@keyframes dogSlide {
+    from {
+        transform: translateX(0)
+    }
+
+    to {
+        transform: translateX(-50%)
+    }
+}
+
+@media (max-width:700px) {
+    .dashboard-home .dog-card {
+        min-width: 180px
+    }
+
+    .dashboard-home .dog-card img {
+        height: 120px
+    }
+}
+
+/* =======================
+   PETS PAGE
+======================= */
+.add-pet-btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 12px 22px;
+    background: #ff7f50;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.add-pet-btn:hover {
+    background: #ff5722;
+}
+
+.pets-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.pet-card {
+    background: white;
+    border-radius: 14px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.pet-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* =======================
+   FEATURE / CARDS PAGES
+======================= */
+.feature-container {
+    padding: 30px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+.feature-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.feature-card-content {
+    padding: 15px;
+    text-align: center;
+}
+
+.feature-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #ff7f50;
+    color: white;
+    border-radius: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.feature-btn:hover {
+    background: #ff5722;
+}
+
+/* =======================
+   FOOTER
+======================= */
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+/* =======================
+   MY PETS – INTERACTIVE
+======================= */
+
+.pets-container {
+    padding: 30px;
+}
+
+.pets-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.pets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.pet-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.pet-card:hover {
+    transform: translateY(-8px);
+}
+
+.pet-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.pet-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.pet-info h3 {
+    color: #ff5722;
+    margin-bottom: 8px;
+}
+
+.pet-info p {
+    font-size: 14px;
+    color: #555;
+}
+
+.pet-actions {
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.pet-actions a {
+    padding: 6px 16px;
+    border-radius: 20px;
+    background: #ff7f50;
+    color: white;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.pet-actions a:hover {
+    background: #ff5722;
+}
+
+.pet-actions .danger {
+    background: #ff4d4d;
+}
+
+.pet-actions .danger:hover {
+    background: #d60000;
+}
+
+.no-pets {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 40px;
+}
+
+.add-pet-form input[type="text"],
+.add-pet-form input[type="number"],
+.add-pet-form input[type="file"] {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 5px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.add-pet-form button.feature-btn {
+    margin-top: 10px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff8a00, #ff5f6d);
+    color: white;
+    transition: 0.3s;
+}
+
+.add-pet-form button.feature-btn:hover {
+    background: linear-gradient(135deg, #ff5f6d, #ff8a00);
+    transform: translateY(-3px);
+}
+
+/* =======================
+   ADD / EDIT PET FORM
+======================= */
+.add-pet-form {
+    max-width: 400px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.add-pet-form input[type="text"],
+.add-pet-form input[type="number"],
+.add-pet-form input[type="file"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.add-pet-form input[type="text"]:focus,
+.add-pet-form input[type="number"]:focus,
+.add-pet-form input[type="file"]:focus {
+    outline: none;
+    border-color: #ff7f50;
+    box-shadow: 0 0 5px rgba(255, 127, 80, 0.5);
+}
+
+.add-pet-form button {
+    background: linear-gradient(135deg, #ff8a00, #ff5f6d);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-top: 10px;
+}
+
+.add-pet-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(135deg, #ff5f6d, #ff8a00);
+}
+
+/* Current pet image preview */
+.add-pet-form img {
+    margin: 10px 0;
+    border-radius: 12px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* No pets message */
+.no-pets {
+    font-size: 18px;
+    color: #ff5722;
+    margin-top: 20px;
+}
+
+/* Pet actions inside cards */
+.pet-actions a {
+    display: inline-block;
+    margin: 5px 8px;
+    padding: 8px 15px;
+    border-radius: 12px;
+    background: #ff7f50;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.pet-actions a:hover {
+    background: #ff5722;
+    transform: translateY(-2px);
+}
+
+/* Optional: responsive adjustments */
+@media (max-width: 500px) {
+    .add-pet-form {
+        padding: 20px;
+    }
+
+    .add-pet-form button {
+        width: 100%;
+    }
+}
+
+/* =======================
+   DASHBOARD PETS PAGE
+======================= */
+.dashboard-container {
+    padding: 30px;
+    text-align: center;
+}
+
+/* Add Pet button */
+.add-pet-btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #ff8a00, #ff5f6d);
+    color: white;
+    border-radius: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.add-pet-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(135deg, #ff5f6d, #ff8a00);
+}
+
+/* Pets list grid */
+.pets-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* Individual pet card */
+.pet-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pet-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Pet image */
+.pet-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+/* Pet info */
+.pet-info h3 {
+    margin-bottom: 5px;
+    color: #ff5722;
+}
+
+.pet-info p {
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Edit/Delete buttons inside pet card */
+.pet-actions {
+    margin-top: 10px;
+}
+
+.pet-actions a {
+    display: inline-block;
+    margin: 5px 5px 0 0;
+    padding: 6px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #ff8a00, #ff5f6d);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-size: 14px;
+}
+
+.pet-actions a.danger {
+    background: linear-gradient(135deg, #ff3b3b, #ff0000);
+}
+
+.pet-actions a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.pet-actions a.danger:hover {
+    background: linear-gradient(135deg, #ff0000, #ff3b3b);
+}
+
+/* No pets message */
+.no-pets {
+    font-size: 18px;
+    color: #777;
+    margin-top: 20px;
+}
+
+.pets-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.pet-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.pet-card:hover {
+    transform: translateY(-5px);
+}
+
+.pet-card h3 {
+    color: #ff5722;
+    margin-bottom: 8px;
+}
+
+.pet-actions a {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 5px 12px;
+    background: #ff7f50;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.pet-actions a:hover {
+    background: #ff5722;
+}
+
+/* =======================
+   LANDING PAGE
+======================= */
+.landing-body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+}
+
+.landing-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.landing-box {
+    background: #fff;
+    padding: 50px 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.landing-box h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.landing-box p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn-landing {
+    display: inline-block;
+    text-decoration: none;
+    background: #ff7f50;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-landing:hover {
+    background: #ff5722;
+}
+
+/* =======================
+   LOGIN / REGISTER CONTAINER
+======================= */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+    font-family: Arial, sans-serif;
+    flex: 1;
+}
+
+.login-container form {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #ff5722;
+}
+
+.login-container input[type="text"],
+.login-container input[type="email"],
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.login-container input[type="text"]:focus,
+.login-container input[type="email"]:focus,
+.login-container input[type="password"]:focus {
+    outline: none;
+    border-color: #ff7f50;
+    box-shadow: 0 0 5px rgba(255, 127, 80, 0.5);
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #ff8a00, #ff5f6d);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-container button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(135deg, #ff5f6d, #ff8a00);
+}
+
+/* Optional: Responsive */
+@media (max-width: 500px) {
+    .login-container form {
+        padding: 30px 20px;
+    }
+
+    .login-container button {
+        font-size: 14px;
+    }
+}
+
+/* Make the page container take full height */
+
+/* Wrap all content in a flex container */
+.dashboard-container,
+.feature-container,
+.main-content,
+.main-container {
+    flex: 1 0 auto;
+}
+
+.main-container {
+    padding-bottom: 0;
+}
+
+/* Footer styling */
+footer {
+    flex-shrink: 0;
+    min-height: 60px;
+    background-color: #333;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Coupons */
+.coupon-box {
+    margin-top: 8px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px
+}
+
+.coupon-title {
+    font-weight: 800;
+    font-size: 13px;
+    color: #334155;
+    margin-bottom: 8px
+}
+
+.coupon-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px
+}
+
+.coupon-chip {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    border-radius: 999px;
+    padding: 6px 10px;
+    cursor: pointer;
+    text-align: left
+}
+
+.coupon-chip.active {
+    border-color: #2563eb;
+    background: #eff6ff
+}
+
+.coupon-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 8px
+}
+
+.coupon-best {
+    border: none;
+    border-radius: 8px;
+    padding: 7px 10px;
+    cursor: pointer;
+    background: #111827;
+    color: #fff;
+    font-weight: 900
+}
+
+.coupon-best:hover {
+    filter: brightness(1.05)
+}
+
+.coupon-chip .c-code {
+    font-weight: 900;
+    color: #0f172a;
+    margin-right: 6px
+}
+
+.coupon-chip .c-meta {
+    font-size: 12px;
+    color: #475569
+}
+
+.coupon-none {
+    font-size: 12px;
+    color: #64748b
+}
