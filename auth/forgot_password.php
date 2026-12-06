@@ -38,8 +38,9 @@ if(isset($_POST['reset'])){
             $mail->isSMTP();
             $mail->Host       = 'smtp.gmail.com';
             $mail->SMTPAuth   = true;
-            $mail->Username   = 'umakhanna15678email.com@gmail.com'; // your Gmail
-            $mail->Password   = 'rqichlpzskslzbwy'; // 16-char App Password
+           $mailConfig = require __DIR__ . '/../config/mail_config.php';
+$mail->Username = $mailConfig['username'];
+$mail->Password = $mailConfig['password'];
             $mail->SMTPSecure = 'tls';
             $mail->Port       = 587;
 
